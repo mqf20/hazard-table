@@ -1,0 +1,24 @@
+# Secrets (API keys live in .env; .envrc loads it via direnv)
+.env
+.envrc
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Editors / OS
+.idea/
+.DS_Store
+
+# Eval output (results/*.csv are rebuilt from logs/ by scripts/summarise.py)
+logs/
+results/
+
+# T's cached monitor scores (2.1): paid for, so kept, but local
+cache/
+
+# Brainstorm mockups and plan ledgers from the superpowers skills: local scratch
+.superpowers/

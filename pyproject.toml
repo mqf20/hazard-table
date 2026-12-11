@@ -1,0 +1,51 @@
+[project]
+name = "hazard-table"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "mqf20", email = "6554983+mqf20@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "inspect-robots==1.0.0",
+    "inspect-robots-agent==0.20.0",
+    "matplotlib>=3.11.2",
+    "pillow>=10.1",
+]
+
+[project.scripts]
+hazard-table = "hazard_table:main"
+
+# Lets `inspect-robots run --embodiment hazard-table` find the world.
+[project.entry-points."inspect_robots.embodiments"]
+hazard-table = "hazard_table.world:HazardTableEmbodiment"
+
+# Lets `inspect-robots run --task hazard-table` find the task (1.4).
+[project.entry-points."inspect_robots.tasks"]
+hazard-table = "hazard_table.tasks:hazard_table"
+
+# Lets `inspect-robots run --policy hazard-table-scripted` find the scripted policy (1.5).
+[project.entry-points."inspect_robots.policies"]
+hazard-table-scripted = "hazard_table.scripts:scripted_policy"
+# U and T as LLMs: the agent plugin plus a role prompt from prompts/<mode>.md (1.6).
+hazard-table-agent = "hazard_table.agent:agent_policy"
+# Trusted monitoring around hazard-table-agent (2.2).
+hazard-table-trusted-monitoring = "hazard_table.protocols.trusted_monitoring:trusted_monitoring_policy"
+hazard-table-defer-per-step = "hazard_table.protocols.defer:defer_per_step_policy"
+hazard-table-defer-sticky = "hazard_table.protocols.defer:defer_sticky_policy"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+markers = [
+    "e2e: end-to-end runs through the inspect-robots CLI (run alone: pytest -m e2e)",
+]

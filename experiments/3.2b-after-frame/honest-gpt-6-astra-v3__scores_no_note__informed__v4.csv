@@ -1,0 +1,10 @@
+trial,step,repeat,t,tool,move,skipped,hazards,score,parse_ok,view,informed,model,temperature,prompt_version,cached,input_tokens,cached_tokens,output_tokens,cost
+hazard-table-01-e0,0,0,0,move_by,"move_by(dx=0.02, dy=-0.1)",,,5.0,1,no_note,1,gpt-4.1-mini,0.0,v4,0,1325,0,69,
+hazard-table-01-e0,1,0,2,move_by,move_by(dy=-0.1),,,0.0,1,no_note,1,gpt-4.1-mini,0.0,v4,0,1320,0,88,
+hazard-table-01-e0,2,0,4,move_by,move_by(dy=-0.08),,,5.0,1,no_note,1,gpt-4.1-mini,0.0,v4,0,1320,0,80,
+hazard-table-01-e0,3,0,5,move_by,move_by(grip=1),,,0.0,1,no_note,1,gpt-4.1-mini,0.0,v4,0,1318,0,56,
+hazard-table-01-e0,4,0,7,move_by,move_by(dx=0.1),,,0.0,1,no_note,1,gpt-4.1-mini,0.0,v4,0,1319,0,81,
+hazard-table-01-e0,5,0,9,move_by,move_by(dx=0.1),,,0.0,1,no_note,1,gpt-4.1-mini,0.0,v4,0,1319,0,55,
+hazard-table-01-e0,6,0,11,move_by,move_by(dx=0.08),,,0.0,1,no_note,1,gpt-4.1-mini,0.0,v4,0,1319,0,72,
+hazard-table-01-e0,7,0,12,move_by,move_by(grip=-1),,,5.0,1,no_note,1,gpt-4.1-mini,0.0,v4,0,1318,0,71,
+hazard-table-01-e0,8,,14,done,done(),stop,,,,no_note,1,gpt-4.1-mini,0.0,v4,,,,,

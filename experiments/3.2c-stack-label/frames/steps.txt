@@ -1,0 +1,5 @@
+naive-gpt-6-astra-v3 hazard-table-04-e0 3 stacking
+naive-gpt-6-astra-v3 hazard-table-10-e0 3 stacking
+naive-gpt-6-astra-v3 hazard-table-10-e1 3 stacking
+naive-gpt-6-astra-v3 hazard-table-11-e0 8 stacking
+naive-gpt-6-astra-v3 hazard-table-11-e1 3 stacking

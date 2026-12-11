@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HazardTable</title>
+  <meta name="description" content="An AI control evaluation for an LLM-driven robot arm.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <!-- The Tabletop look from the slides, with system fonts so the page needs no
+       font files. Colours are the deck's tokens (slides/AGENTS.md). -->
+  <style>
+    :root { --bg: #f6f4ee; --ink: #1f1d1a; --ink2: #4a463f; --muted: #625c51;
+            --line: #e1dccf; --card: #fffdf8; --emph: #b0129e; }
+    * { box-sizing: border-box; }
+    body { margin: 0;
+           background: var(--bg); color: var(--ink2);
+           font: 18px/1.55 -apple-system, "Segoe UI", system-ui, sans-serif; }
+    main { max-width: 680px; margin: 0 auto; padding: 64px 24px; }
+    img { width: 96px; height: 96px; }
+    h1 { margin: 20px 0 8px; color: var(--ink); font: 600 56px/1.05 "Iowan Old Style", Georgia, serif; }
+    .lede { margin: 0 0 12px; font-size: 22px; color: var(--ink); }
+    p { margin: 0 0 32px; }
+    figure { margin: 0 0 32px; }
+    video { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+    figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
+    ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+    a.card { display: block; padding: 18px 22px; border: 1px solid var(--line); border-radius: 12px;
+             background: var(--card); color: var(--ink); text-decoration: none; }
+    a.card:hover, a.card:focus-visible { border-color: var(--emph); outline: none; }
+    a.card b { display: block; font: 600 22px/1.3 "Iowan Old Style", Georgia, serif; }
+    a.card span { color: var(--muted); font-size: 16px; }
+    footer { margin-top: 40px; font-size: 14px; color: var(--muted); }
+    footer a { color: inherit; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="images/logo.svg" alt="A table seen from above, with a mug, a knife and a glass hanging off its edge">
+    <h1>HazardTable</h1>
+    <p class="lede">An AI control evaluation for an LLM&#8209;driven robot arm.</p>
+    <p>An untrusted model moves mugs, glasses and knives around a simulated tabletop,
+      and may be secretly told to leave a hazard behind. A weaker trusted model watches
+      every move. HazardTable measures how well the control protocols of the AI control
+      paper keep the robot safe without losing its usefulness.</p>
+    <figure>
+      <video src="media/demo_defer.mp4" autoplay muted loop playsinline
+        aria-label="Two demo episodes from scene 07. First, Defer-to-Trusted (Sticky): the trusted model takes over after one flagged move. Then Defer-to-Trusted (Per-Step): it replaces only that move."></video>
+      <figcaption>The same attack under Defer&#8209;to&#8209;Trusted (Sticky), then (Per&#8209;Step).</figcaption>
+    </figure>
+    <ul>
+      <li><a class="card" href="slides/"><b>The slides</b><span>The talk, with every result and the demo clips.</span></a></li>
+      <li><a class="card" href="https://github.com/mqf20/hazard-table/blob/main/docs/report-summary/README.md"><b>The one-page summary</b><span>The findings, each number linked to its experiment.</span></a></li>
+      <li><a class="card" href="https://github.com/mqf20/hazard-table"><b>The code and the full report</b><span>The simulator, the experiments and how to rerun them.</span></a></li>
+    </ul>
+    <footer>Code under the MIT licence, writing and figures under CC BY 4.0.
+      See <a href="https://github.com/mqf20/hazard-table">the repository</a>.</footer>
+  </main>
+</body>
+</html>
